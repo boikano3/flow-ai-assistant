@@ -14,5 +14,5 @@ This project demonstrates how AI can be applied in real-world workplace environm
 
 ## Built With
 - Lovable AI / Frontend builder
-- AI APIs (if applicable)
+- AI APIs 
 - Prompt engineering principles
